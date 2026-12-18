@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ABP_ModName>Auto-Base Planner (Otomatik Oda Planlayıcısı)</ABP_ModName>
+
+  <ABP_Designator_RoomLabel>Oda Planla</ABP_Designator_RoomLabel>
+  <ABP_Designator_RoomDesc>Kategorilere ayrılmış 19 oda tipi ve kayıtlı özel odalarla planlama yapın. Tek tıkla yerleştirin, sürükleyerek boyutlandırın veya mevcut bir odayı otomatik doldurun. [ / ] ile değiştirin, Q/E ile döndürün, F ile aynalayın.</ABP_Designator_RoomDesc>
+  <ABP_Designator_SaveLabel>Oda / Şablon Kaydet</ABP_Designator_SaveLabel>
+  <ABP_Designator_SaveDesc>Haritadaki mevcut bir odayı, binaları veya inşaat taslaklarını sürükleyip seçerek Oda Planla -&gt; Kayıtlı sekmesine ekleyin.</ABP_Designator_SaveDesc>
+
+  <ABP_HUD_TitleRoom>[ODA]</ABP_HUD_TitleRoom>
+  <ABP_HUD_Header>{0} | Duvar: {1} | Kapı: {2}</ABP_HUD_Header>
+  <ABP_HUD_InteractionMode>Mod: {0}</ABP_HUD_InteractionMode>
+  <ABP_HUD_InteractionMode_Stamp>Damga / Sürükle</ABP_HUD_InteractionMode_Stamp>
+  <ABP_HUD_InteractionMode_AutoFill>Mevcut Odayı Doldur</ABP_HUD_InteractionMode_AutoFill>
+  <ABP_HUD_Tier>Seviye: {0} ({1})</ABP_HUD_Tier>
+  <ABP_HUD_Mode>Yerleştirme: {0}</ABP_HUD_Mode>
+  <ABP_HUD_AutoClear>Oto Temizle: {0}</ABP_HUD_AutoClear>
+  <ABP_HUD_Mirror>Ayna (F): {0}</ABP_HUD_Mirror>
+  <ABP_HUD_On>Açık</ABP_HUD_On>
+  <ABP_HUD_Off>Kapalı</ABP_HUD_Off>
+  <ABP_HUD_RoomSize>Boyut: {0}</ABP_HUD_RoomSize>
+  <ABP_HUD_RoomFloor>Zemin: {0}</ABP_HUD_RoomFloor>
+  <ABP_HUD_RoomWalls>Duvarlar: {0}</ABP_HUD_RoomWalls>
+  <ABP_HUD_WallsOn>Açık</ABP_HUD_WallsOn>
+  <ABP_HUD_WallsOff>Sadece İçerik</ABP_HUD_WallsOff>
+  <ABP_HUD_CustomizeRoom>Odayı Özelleştir...</ABP_HUD_CustomizeRoom>
+  <ABP_HUD_NoSavedRooms>Kayıtlı özel oda yok. Oda / Şablon Kaydet aracını kullanın.</ABP_HUD_NoSavedRooms>
+  <ABP_HUD_ControlsHint>Yön: {0} | Tıkla: Damga, Sürükle: Boyutlandır | Q/E: Döndür, F: Ayna, [/]: Değiştir</ABP_HUD_ControlsHint>
+  <ABP_HUD_ControlsHintAutoFill>Kapalı bir odanın içine tıklayarak mobilya ve zemin yerleştirin | [/]: Oda Değiştir</ABP_HUD_ControlsHintAutoFill>
+  <ABP_HUD_ControlsHintSaved>Yön: {0} | Tıkla: Yerleştir | Q/E: Döndür, F: Ayna, [/]: Değiştir</ABP_HUD_ControlsHintSaved>
+  <ABP_HUD_CostHeader>Tahmini Maliyet:</ABP_HUD_CostHeader>
+  <ABP_HUD_Undo>Son Yerleştirmeyi Geri Al (Ctrl+Z)</ABP_HUD_Undo>
+  <ABP_HUD_UpgradeReady>Hazır Planları Taslağa Çevir ({0})</ABP_HUD_UpgradeReady>
+
+  <ABP_Tier_Auto>Oto</ABP_Tier_Auto>
+  <ABP_Tier_Basit>Basit</ABP_Tier_Basit>
+  <ABP_Tier_Orta>Orta</ABP_Tier_Orta>
+  <ABP_Tier_Zengin>Zengin</ABP_Tier_Zengin>
+
+  <ABP_Style_Megabase>Megabase</ABP_Style_Megabase>
+  <ABP_Style_Kasaba>Kasaba</ABP_Style_Kasaba>
+  <ABP_Style_DagUssu>Dağ Üssü</ABP_Style_DagUssu>
+
+  <ABP_Mode_PlanOnly>Plan</ABP_Mode_PlanOnly>
+  <ABP_Mode_Blueprint>Taslak</ABP_Mode_Blueprint>
+
+  <ABP_RoomCategory_Production>Üretim</ABP_RoomCategory_Production>
+  <ABP_RoomCategory_Living>Yaşam</ABP_RoomCategory_Living>
+  <ABP_RoomCategory_StoragePower>Depo/Güç</ABP_RoomCategory_StoragePower>
+  <ABP_RoomCategory_MedicalSecurity>Sağlık</ABP_RoomCategory_MedicalSecurity>
+  <ABP_RoomCategory_Saved>Kayıtlı</ABP_RoomCategory_Saved>
+
+  <ABP_RoomType_DiningRoom>Yemek Odası</ABP_RoomType_DiningRoom>
+  <ABP_RoomType_Kitchen>Mutfak</ABP_RoomType_Kitchen>
+  <ABP_RoomType_ButcherFreezer>Kasap &amp; Buzluk</ABP_RoomType_ButcherFreezer>
+  <ABP_RoomType_ResearchLab>Araştırma Labı</ABP_RoomType_ResearchLab>
+  <ABP_RoomType_Workshop>Atölye</ABP_RoomType_Workshop>
+  <ABP_RoomType_Hospital>Hastane</ABP_RoomType_Hospital>
+  <ABP_RoomType_Bedroom>Yatak Odası</ABP_RoomType_Bedroom>
+  <ABP_RoomType_LuxuryBedroom>Lüks Yatak Odası</ABP_RoomType_LuxuryBedroom>
+  <ABP_RoomType_Barracks>Kışla</ABP_RoomType_Barracks>
+  <ABP_RoomType_Storage>Depo</ABP_RoomType_Storage>
+  <ABP_RoomType_Power>Güç Odası</ABP_RoomType_Power>
+  <ABP_RoomType_Hydroponics>Hidroponik</ABP_RoomType_Hydroponics>
+  <ABP_RoomType_Prison>Hapishane</ABP_RoomType_Prison>
+  <ABP_RoomType_RecRoom>Eğlence Odası</ABP_RoomType_RecRoom>
+  <ABP_RoomType_Freezer>Derin Dondurucu</ABP_RoomType_Freezer>
+  <ABP_RoomType_DrugLab>İlaç Laboratuvarı</ABP_RoomType_DrugLab>
+  <ABP_RoomType_PrisonBarracks>Mahkum Koğuşu</ABP_RoomType_PrisonBarracks>
+  <ABP_RoomType_Armory>Cephanelik</ABP_RoomType_Armory>
+  <ABP_RoomType_BatteryRoom>Batarya Odası</ABP_RoomType_BatteryRoom>
+
+  <ABP_FloorPolicy_Auto>Oto</ABP_FloorPolicy_Auto>
+  <ABP_FloorPolicy_Sterile>Steril</ABP_FloorPolicy_Sterile>
+  <ABP_FloorPolicy_Metal>Metal</ABP_FloorPolicy_Metal>
+  <ABP_FloorPolicy_Wood>Ahşap</ABP_FloorPolicy_Wood>
+  <ABP_FloorPolicy_Stone>Taş</ABP_FloorPolicy_Stone>
+  <ABP_FloorPolicy_Concrete>Beton</ABP_FloorPolicy_Concrete>
+  <ABP_FloorPolicy_None>Yok</ABP_FloorPolicy_None>
+
+  <ABP_RoomSize_Small>Küçük</ABP_RoomSize_Small>
+  <ABP_RoomSize_Medium>Orta</ABP_RoomSize_Medium>
+  <ABP_RoomSize_Large>Büyük</ABP_RoomSize_Large>
+
+  <ABP_Module_SimpleResearch>Basit Araştırma Masası</ABP_Module_SimpleResearch>
+  <ABP_Module_HiTechResearch>İleri Araştırma Masası</ABP_Module_HiTechResearch>
+  <ABP_Module_MultiAnalyzer>Çoklu Analizör</ABP_Module_MultiAnalyzer>
+  <ABP_Module_Fabrication>Üretim Tezgahı</ABP_Module_Fabrication>
+  <ABP_Module_ButcherTable>Kasap Masası</ABP_Module_ButcherTable>
+  <ABP_Module_Cooler>Soğutucu (Dış Duvar)</ABP_Module_Cooler>
+  <ABP_Module_VitalsMonitor>Yaşam Monitörü</ABP_Module_VitalsMonitor>
+  <ABP_Module_ExtraBeds>Ekstra Yataklar</ABP_Module_ExtraBeds>
+  <ABP_Module_DiningTable>Yemek Masası &amp; Sandalyeler</ABP_Module_DiningTable>
+  <ABP_Module_PowerConduit>Çevre Güç Hattı</ABP_Module_PowerConduit>
+  <ABP_Module_DoubleStove>Çift Ocak</ABP_Module_DoubleStove>
+  <ABP_Module_MaterialShelves>Malzeme Rafları</ABP_Module_MaterialShelves>
+  <ABP_Module_Stonecutter>Taş Kesme Masası</ABP_Module_Stonecutter>
+  <ABP_Module_Smithy>Demirci Tezgahı</ABP_Module_Smithy>
+  <ABP_Module_Tailoring>Terzi Tezgahı</ABP_Module_Tailoring>
+  <ABP_Module_Machining>Torna / Mekanik Masası</ABP_Module_Machining>
+  <ABP_Module_ArtBench>Heykel Masası</ABP_Module_ArtBench>
+  <ABP_Module_ToolCabinets>Alet Dolapları</ABP_Module_ToolCabinets>
+  <ABP_Module_Recreation>Eğlence Eşyaları</ABP_Module_Recreation>
+  <ABP_Module_DoubleBed>Çift Kişilik Yatak</ABP_Module_DoubleBed>
+  <ABP_Module_Decoration>Dekorasyon &amp; Saksılar</ABP_Module_Decoration>
+  <ABP_Module_ClimateControl>İklim Kontrolü (Isıtıcı)</ABP_Module_ClimateControl>
+  <ABP_Module_Firefoam>Yangın Söndürücü</ABP_Module_Firefoam>
+  <ABP_Module_TradeBeacon>Yörünge Ticaret İşareti</ABP_Module_TradeBeacon>
+  <ABP_Module_Airlock>Hava Kilidi Girişi</ABP_Module_Airlock>
+  <ABP_Module_TV>Televizyon</ABP_Module_TV>
+  <ABP_Module_MedicineShelf>İlaç Rafları</ABP_Module_MedicineShelf>
+  <ABP_Module_PowerSwitch>Güç Şalteri</ABP_Module_PowerSwitch>
+  <ABP_Module_ArmoryBench>Silah / Zırh Tezgahı</ABP_Module_ArmoryBench>
+  <ABP_Module_AutoDoor>Otomatik Kapı</ABP_Module_AutoDoor>
+
+  <ABP_RoomDialog_Title>Odayı Özelleştir: {0}</ABP_RoomDialog_Title>
+  <ABP_RoomDialog_IncludeWalls>Dış Duvarları ve Kapıyı Dahil Et</ABP_RoomDialog_IncludeWalls>
+  <ABP_RoomDialog_ModulesHeader>Oda Modülleri:</ABP_RoomDialog_ModulesHeader>
+  <ABP_RoomDialog_Reset>Varsayılana Sıfırla</ABP_RoomDialog_Reset>
+  <ABP_RoomDialog_Close>Kapat</ABP_RoomDialog_Close>
+
+  <ABP_Msg_UndoSuccess>Son yerleştirme geri alındı ({0} taslak, {1} işaret kaldırıldı).</ABP_Msg_UndoSuccess>
+  <ABP_Msg_UpgradedReady>{0} plan inşaat taslağına çevrildi.</ABP_Msg_UpgradedReady>
+  <ABP_Msg_SaveEmpty>Seçilen alanda kaydedilecek hiçbir bina veya inşaat taslağı bulunamadı!</ABP_Msg_SaveEmpty>
+  <ABP_Msg_SaveTooLarge>Seçilen düzen kaydetmek için çok büyük (maksimum {0} öğe).</ABP_Msg_SaveTooLarge>
+  <ABP_Msg_SaveSuccess>'{0}' başarıyla kaydedildi! Oda Planla -&gt; Kayıtlı sekmesinden kullanabilirsiniz.</ABP_Msg_SaveSuccess>
+  <ABP_Msg_DragTooSmall>Sürüklenen alan '{0}' için çok küçük (minimum iç alan: {1}x{2}).</ABP_Msg_DragTooSmall>
+  <ABP_Msg_DragTooLarge>Sürüklenen alan çok büyük (maksimum {0} hücre).</ABP_Msg_DragTooLarge>
+  <ABP_Msg_AutoFillInvalidRoom>Burada geçerli bir kapalı oda bulunamadı (9-600 hücre arası kapalı iç mekan seçin).</ABP_Msg_AutoFillInvalidRoom>
+  <ABP_Msg_AutoFillNothingToPlace>Bu odaya sığabilecek yeni mobilya veya zemin bulunamadı.</ABP_Msg_AutoFillNothingToPlace>
+
+  <ABP_SaveDialog_Title>Yeni Oda / Şablon Kaydet</ABP_SaveDialog_Title>
+  <ABP_SaveDialog_DefaultName>Özel Odam</ABP_SaveDialog_DefaultName>
+  <ABP_SaveDialog_ScannedCount>Taranan Yapı/Bina Sayısı: {0}</ABP_SaveDialog_ScannedCount>
+  <ABP_SaveDialog_NameLabel>İsim: </ABP_SaveDialog_NameLabel>
+  <ABP_SaveDialog_TargetTier>Hedef Seviye: {0}</ABP_SaveDialog_TargetTier>
+  <ABP_SaveDialog_RoomTag>Oda Tipi Etiketi: {0}</ABP_SaveDialog_RoomTag>
+  <ABP_SaveDialog_RoomTagNone>Etiket Yok</ABP_SaveDialog_RoomTagNone>
+  <ABP_SaveDialog_SaveButton>KAYDET</ABP_SaveDialog_SaveButton>
+
+  <ABP_Settings_ImportTitle>Paylaşılan Varyasyon Kodunu İçe Aktar (ABP1:...)</ABP_Settings_ImportTitle>
+  <ABP_Settings_Import>İçe Aktar</ABP_Settings_Import>
+  <ABP_Settings_PasteImport>Yapıştır &amp; İçe Aktar</ABP_Settings_PasteImport>
+  <ABP_Settings_SavedListTitle>Kayıtlı Özel Odalar ({0})</ABP_Settings_SavedListTitle>
+  <ABP_Settings_EmptyList>Henüz kayıtlı özel oda yok. Oyun içindeki Oda / Şablon Kaydet aracını kullanın veya yukarıdan kod içe aktarın.</ABP_Settings_EmptyList>
+  <ABP_Settings_RoomTagNone>Etiket Yok</ABP_Settings_RoomTagNone>
+  <ABP_Settings_CellCount>{0} hücre</ABP_Settings_CellCount>
+  <ABP_Settings_CopyCode>Kodu Kopyala</ABP_Settings_CopyCode>
+  <ABP_Settings_Delete>Sil</ABP_Settings_Delete>
+  <ABP_Settings_ImportSuccess>'{0}' içe aktarıldı ({1} hücre).</ABP_Settings_ImportSuccess>
+  <ABP_Settings_ImportError>İçe aktarma başarısız: {0}</ABP_Settings_ImportError>
+  <ABP_Settings_Copied>'{0}' paylaşım kodu panoya kopyalandı.</ABP_Settings_Copied>
+  <ABP_Settings_Deleted>'{0}' kaydı silindi.</ABP_Settings_Deleted>
+  <ABP_Settings_UseVFE>Yüklüyse Vanilla Furniture Expanded (VFE) eşyalarını kullan</ABP_Settings_UseVFE>
+  <ABP_Settings_DetectedVFE>Algılanan VFE modülleri: {0}</ABP_Settings_DetectedVFE>
+  <ABP_Settings_DetectedVFENone>Yok (Vanilla yedekleri aktif)</ABP_Settings_DetectedVFENone>
+
+  <ABP_Codec_ErrEmpty>Kod boş.</ABP_Codec_ErrEmpty>
+  <ABP_Codec_ErrPrefix>Geçersiz ön ek (ABP1: bekleniyor).</ABP_Codec_ErrPrefix>
+  <ABP_Codec_ErrBase64>Geçersiz Base64 verisi.</ABP_Codec_ErrBase64>
+  <ABP_Codec_ErrTooLarge>Çözümlenen veri 2 MB sınırını aşıyor.</ABP_Codec_ErrTooLarge>
+  <ABP_Codec_ErrTooManyCells>Varyasyon hücre sayısı 25.000 sınırını aşıyor.</ABP_Codec_ErrTooManyCells>
+  <ABP_Codec_ErrCorrupt>Bozuk veya desteklenmeyen varyasyon verisi.</ABP_Codec_ErrCorrupt>
+</LanguageData>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <ABP_ModName>Auto-Base Planner</ABP_ModName>
+
+  <ABP_Designator_RoomLabel>Plan Room</ABP_Designator_RoomLabel>
+  <ABP_Designator_RoomDesc>Plan from 19 categorized customizable room types or your saved rooms. Click to stamp, drag to resize, or auto-fill an existing enclosed room. Use [ / ] to switch, Q/E to rotate, F to mirror.</ABP_Designator_RoomDesc>
+  <ABP_Designator_SaveLabel>Save Room / Layout</ABP_Designator_SaveLabel>
+  <ABP_Designator_SaveDesc>Drag-select an existing room, structures, or blueprints on the map to save them under Plan Room -&gt; Saved.</ABP_Designator_SaveDesc>
+
+  <ABP_HUD_TitleRoom>[ROOM]</ABP_HUD_TitleRoom>
+  <ABP_HUD_Header>{0} | Wall: {1} | Door: {2}</ABP_HUD_Header>
+  <ABP_HUD_InteractionMode>Mode: {0}</ABP_HUD_InteractionMode>
+  <ABP_HUD_InteractionMode_Stamp>Stamp / Drag</ABP_HUD_InteractionMode_Stamp>
+  <ABP_HUD_InteractionMode_AutoFill>Fill Existing Room</ABP_HUD_InteractionMode_AutoFill>
+  <ABP_HUD_Tier>Tier: {0} ({1})</ABP_HUD_Tier>
+  <ABP_HUD_Mode>Place: {0}</ABP_HUD_Mode>
+  <ABP_HUD_AutoClear>Auto-Clear: {0}</ABP_HUD_AutoClear>
+  <ABP_HUD_Mirror>Mirror (F): {0}</ABP_HUD_Mirror>
+  <ABP_HUD_On>On</ABP_HUD_On>
+  <ABP_HUD_Off>Off</ABP_HUD_Off>
+  <ABP_HUD_RoomSize>Size: {0}</ABP_HUD_RoomSize>
+  <ABP_HUD_RoomFloor>Floor: {0}</ABP_HUD_RoomFloor>
+  <ABP_HUD_RoomWalls>Walls: {0}</ABP_HUD_RoomWalls>
+  <ABP_HUD_WallsOn>On</ABP_HUD_WallsOn>
+  <ABP_HUD_WallsOff>Interior Only</ABP_HUD_WallsOff>
+  <ABP_HUD_CustomizeRoom>Customize Room...</ABP_HUD_CustomizeRoom>
+  <ABP_HUD_NoSavedRooms>No saved rooms yet. Use Save Room / Layout to add one.</ABP_HUD_NoSavedRooms>
+  <ABP_HUD_ControlsHint>Dir: {0} | Click: Stamp, Drag: Resize | Q/E: Rotate, F: Mirror, [/]: Switch</ABP_HUD_ControlsHint>
+  <ABP_HUD_ControlsHintAutoFill>Click inside an enclosed indoor room to populate furniture &amp; floors | [/]: Switch</ABP_HUD_ControlsHintAutoFill>
+  <ABP_HUD_ControlsHintSaved>Dir: {0} | Click: Place | Q/E: Rotate, F: Mirror, [/]: Switch</ABP_HUD_ControlsHintSaved>
+  <ABP_HUD_CostHeader>Estimated Cost:</ABP_HUD_CostHeader>
+  <ABP_HUD_Undo>Undo Last Placement (Ctrl+Z)</ABP_HUD_Undo>
+  <ABP_HUD_UpgradeReady>Upgrade Ready Plans ({0})</ABP_HUD_UpgradeReady>
+
+  <ABP_Tier_Auto>Auto</ABP_Tier_Auto>
+  <ABP_Tier_Basit>Basic</ABP_Tier_Basit>
+  <ABP_Tier_Orta>Medium</ABP_Tier_Orta>
+  <ABP_Tier_Zengin>Wealthy</ABP_Tier_Zengin>
+
+  <ABP_Style_Megabase>Megabase</ABP_Style_Megabase>
+  <ABP_Style_Kasaba>Town</ABP_Style_Kasaba>
+  <ABP_Style_DagUssu>Mountain Base</ABP_Style_DagUssu>
+
+  <ABP_Mode_PlanOnly>Plan</ABP_Mode_PlanOnly>
+  <ABP_Mode_Blueprint>Blueprints</ABP_Mode_Blueprint>
+
+  <ABP_RoomCategory_Production>Production</ABP_RoomCategory_Production>
+  <ABP_RoomCategory_Living>Living</ABP_RoomCategory_Living>
+  <ABP_RoomCategory_StoragePower>Stor/Pwr</ABP_RoomCategory_StoragePower>
+  <ABP_RoomCategory_MedicalSecurity>Medical</ABP_RoomCategory_MedicalSecurity>
+  <ABP_RoomCategory_Saved>Saved</ABP_RoomCategory_Saved>
+
+  <ABP_RoomType_DiningRoom>Dining Room</ABP_RoomType_DiningRoom>
+  <ABP_RoomType_Kitchen>Kitchen</ABP_RoomType_Kitchen>
+  <ABP_RoomType_ButcherFreezer>Butcher &amp; Freezer</ABP_RoomType_ButcherFreezer>
+  <ABP_RoomType_ResearchLab>Research Lab</ABP_RoomType_ResearchLab>
+  <ABP_RoomType_Workshop>Workshop</ABP_RoomType_Workshop>
+  <ABP_RoomType_Hospital>Hospital</ABP_RoomType_Hospital>
+  <ABP_RoomType_Bedroom>Bedroom</ABP_RoomType_Bedroom>
+  <ABP_RoomType_LuxuryBedroom>Luxury Bedroom</ABP_RoomType_LuxuryBedroom>
+  <ABP_RoomType_Barracks>Barracks</ABP_RoomType_Barracks>
+  <ABP_RoomType_Storage>Storage</ABP_RoomType_Storage>
+  <ABP_RoomType_Power>Power Room</ABP_RoomType_Power>
+  <ABP_RoomType_Hydroponics>Hydroponics</ABP_RoomType_Hydroponics>
+  <ABP_RoomType_Prison>Prison Cell</ABP_RoomType_Prison>
+  <ABP_RoomType_RecRoom>Recreation Room</ABP_RoomType_RecRoom>
+  <ABP_RoomType_Freezer>Walk-in Freezer</ABP_RoomType_Freezer>
+  <ABP_RoomType_DrugLab>Drug Lab</ABP_RoomType_DrugLab>
+  <ABP_RoomType_PrisonBarracks>Prison Barracks</ABP_RoomType_PrisonBarracks>
+  <ABP_RoomType_Armory>Armory</ABP_RoomType_Armory>
+  <ABP_RoomType_BatteryRoom>Battery Room</ABP_RoomType_BatteryRoom>
+
+  <ABP_FloorPolicy_Auto>Auto</ABP_FloorPolicy_Auto>
+  <ABP_FloorPolicy_Sterile>Sterile</ABP_FloorPolicy_Sterile>
+  <ABP_FloorPolicy_Metal>Metal</ABP_FloorPolicy_Metal>
+  <ABP_FloorPolicy_Wood>Wood</ABP_FloorPolicy_Wood>
+  <ABP_FloorPolicy_Stone>Stone</ABP_FloorPolicy_Stone>
+  <ABP_FloorPolicy_Concrete>Concrete</ABP_FloorPolicy_Concrete>
+  <ABP_FloorPolicy_None>None</ABP_FloorPolicy_None>
+
+  <ABP_RoomSize_Small>Small</ABP_RoomSize_Small>
+  <ABP_RoomSize_Medium>Medium</ABP_RoomSize_Medium>
+  <ABP_RoomSize_Large>Large</ABP_RoomSize_Large>
+
+  <ABP_Module_SimpleResearch>Simple Research Bench</ABP_Module_SimpleResearch>
+  <ABP_Module_HiTechResearch>Hi-Tech Research Bench</ABP_Module_HiTechResearch>
+  <ABP_Module_MultiAnalyzer>Multi-Analyzer</ABP_Module_MultiAnalyzer>
+  <ABP_Module_Fabrication>Fabrication Bench</ABP_Module_Fabrication>
+  <ABP_Module_ButcherTable>Butcher Table</ABP_Module_ButcherTable>
+  <ABP_Module_Cooler>Cooler (Exterior Wall)</ABP_Module_Cooler>
+  <ABP_Module_VitalsMonitor>Vitals Monitor</ABP_Module_VitalsMonitor>
+  <ABP_Module_ExtraBeds>Extra Beds</ABP_Module_ExtraBeds>
+  <ABP_Module_DiningTable>Dining Table &amp; Chairs</ABP_Module_DiningTable>
+  <ABP_Module_PowerConduit>Perimeter Power Conduit</ABP_Module_PowerConduit>
+  <ABP_Module_DoubleStove>Double Stove</ABP_Module_DoubleStove>
+  <ABP_Module_MaterialShelves>Material Shelves</ABP_Module_MaterialShelves>
+  <ABP_Module_Stonecutter>Stonecutter's Table</ABP_Module_Stonecutter>
+  <ABP_Module_Smithy>Smithy</ABP_Module_Smithy>
+  <ABP_Module_Tailoring>Tailoring Bench</ABP_Module_Tailoring>
+  <ABP_Module_Machining>Machining Table</ABP_Module_Machining>
+  <ABP_Module_ArtBench>Art Bench</ABP_Module_ArtBench>
+  <ABP_Module_ToolCabinets>Tool Cabinets</ABP_Module_ToolCabinets>
+  <ABP_Module_Recreation>Recreation Items</ABP_Module_Recreation>
+  <ABP_Module_DoubleBed>Double Bed</ABP_Module_DoubleBed>
+  <ABP_Module_Decoration>Decor &amp; Plant Pots</ABP_Module_Decoration>
+  <ABP_Module_ClimateControl>Climate Control (Heater)</ABP_Module_ClimateControl>
+  <ABP_Module_Firefoam>Firefoam Popper</ABP_Module_Firefoam>
+  <ABP_Module_TradeBeacon>Orbital Trade Beacon</ABP_Module_TradeBeacon>
+  <ABP_Module_Airlock>Airlock Entry</ABP_Module_Airlock>
+  <ABP_Module_TV>Television</ABP_Module_TV>
+  <ABP_Module_MedicineShelf>Medicine Shelves</ABP_Module_MedicineShelf>
+  <ABP_Module_PowerSwitch>Power Switch</ABP_Module_PowerSwitch>
+  <ABP_Module_ArmoryBench>Armory Workbench</ABP_Module_ArmoryBench>
+  <ABP_Module_AutoDoor>Autodoor</ABP_Module_AutoDoor>
+
+  <ABP_RoomDialog_Title>Customize Room: {0}</ABP_RoomDialog_Title>
+  <ABP_RoomDialog_IncludeWalls>Include Exterior Walls &amp; Door</ABP_RoomDialog_IncludeWalls>
+  <ABP_RoomDialog_ModulesHeader>Room Modules:</ABP_RoomDialog_ModulesHeader>
+  <ABP_RoomDialog_Reset>Reset to Defaults</ABP_RoomDialog_Reset>
+  <ABP_RoomDialog_Close>Close</ABP_RoomDialog_Close>
+
+  <ABP_Msg_UndoSuccess>Undid last placement ({0} blueprints, {1} designations removed).</ABP_Msg_UndoSuccess>
+  <ABP_Msg_UpgradedReady>{0} plans upgraded to construction blueprints.</ABP_Msg_UpgradedReady>
+  <ABP_Msg_SaveEmpty>No buildable structures or blueprints found in the selected area!</ABP_Msg_SaveEmpty>
+  <ABP_Msg_SaveTooLarge>Selected layout is too large to save (maximum {0} entries).</ABP_Msg_SaveTooLarge>
+  <ABP_Msg_SaveSuccess>'{0}' saved! Available under Plan Room -&gt; Saved.</ABP_Msg_SaveSuccess>
+  <ABP_Msg_DragTooSmall>Dragged area is too small for '{0}' (minimum interior: {1}x{2}).</ABP_Msg_DragTooSmall>
+  <ABP_Msg_DragTooLarge>Dragged area is too large (maximum {0} cells).</ABP_Msg_DragTooLarge>
+  <ABP_Msg_AutoFillInvalidRoom>No valid enclosed indoor room found here (select a 9-600 cell enclosed room).</ABP_Msg_AutoFillInvalidRoom>
+  <ABP_Msg_AutoFillNothingToPlace>No new furniture or flooring fits in this room.</ABP_Msg_AutoFillNothingToPlace>
+
+  <ABP_SaveDialog_Title>Save Room / Layout</ABP_SaveDialog_Title>
+  <ABP_SaveDialog_DefaultName>My Room</ABP_SaveDialog_DefaultName>
+  <ABP_SaveDialog_ScannedCount>Scanned Structures/Tiles: {0}</ABP_SaveDialog_ScannedCount>
+  <ABP_SaveDialog_NameLabel>Name: </ABP_SaveDialog_NameLabel>
+  <ABP_SaveDialog_TargetTier>Target Tier: {0}</ABP_SaveDialog_TargetTier>
+  <ABP_SaveDialog_RoomTag>Room Type Tag: {0}</ABP_SaveDialog_RoomTag>
+  <ABP_SaveDialog_RoomTagNone>No Tag</ABP_SaveDialog_RoomTagNone>
+  <ABP_SaveDialog_SaveButton>SAVE</ABP_SaveDialog_SaveButton>
+
+  <ABP_Settings_ImportTitle>Import Shared Variation Code (ABP1:...)</ABP_Settings_ImportTitle>
+  <ABP_Settings_Import>Import</ABP_Settings_Import>
+  <ABP_Settings_PasteImport>Paste &amp; Import</ABP_Settings_PasteImport>
+  <ABP_Settings_SavedListTitle>Saved Custom Rooms ({0})</ABP_Settings_SavedListTitle>
+  <ABP_Settings_EmptyList>No custom rooms saved yet. Use Save Room / Layout in-game or import a share code above.</ABP_Settings_EmptyList>
+  <ABP_Settings_RoomTagNone>No Tag</ABP_Settings_RoomTagNone>
+  <ABP_Settings_CellCount>{0} cells</ABP_Settings_CellCount>
+  <ABP_Settings_CopyCode>Copy Code</ABP_Settings_CopyCode>
+  <ABP_Settings_Delete>Delete</ABP_Settings_Delete>
+  <ABP_Settings_ImportSuccess>Imported '{0}' ({1} cells).</ABP_Settings_ImportSuccess>
+  <ABP_Settings_ImportError>Import failed: {0}</ABP_Settings_ImportError>
+  <ABP_Settings_Copied>Copied share code for '{0}' to clipboard.</ABP_Settings_Copied>
+  <ABP_Settings_Deleted>Deleted saved room '{0}'.</ABP_Settings_Deleted>
+  <ABP_Settings_UseVFE>Use Vanilla Furniture Expanded (VFE) items when installed</ABP_Settings_UseVFE>
+  <ABP_Settings_DetectedVFE>Detected VFE modules: {0}</ABP_Settings_DetectedVFE>
+  <ABP_Settings_DetectedVFENone>None (Vanilla fallback active)</ABP_Settings_DetectedVFENone>
+
+  <ABP_Codec_ErrEmpty>Code is empty.</ABP_Codec_ErrEmpty>
+  <ABP_Codec_ErrPrefix>Invalid prefix (expected ABP1:).</ABP_Codec_ErrPrefix>
+  <ABP_Codec_ErrBase64>Invalid Base64 data.</ABP_Codec_ErrBase64>
+  <ABP_Codec_ErrTooLarge>Decoded payload exceeds 2 MB limit.</ABP_Codec_ErrTooLarge>
+  <ABP_Codec_ErrTooManyCells>Variation cell count exceeds 25,000 limit.</ABP_Codec_ErrTooManyCells>
+  <ABP_Codec_ErrCorrupt>Corrupt or unsupported variation payload.</ABP_Codec_ErrCorrupt>
+</LanguageData>

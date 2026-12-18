@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Auto-Base Planner (Room Architect)</name>
+    <author>RimWorldModder</author>
+    <packageId>RimWorldModder.AutoBasePlanner</packageId>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <loadAfter>
+        <li>VanillaExpanded.VFECore</li>
+        <li>VanillaExpanded.VFEMedical</li>
+        <li>VanillaExpanded.VFEProduction</li>
+        <li>VanillaExpanded.VFESpacer</li>
+        <li>VanillaExpanded.VFEPower</li>
+        <li>VanillaExpanded.VFESecurity</li>
+        <li>VanillaExpanded.VFEArchitect</li>
+    </loadAfter>
+    <description>Akıllı oda planlayıcı: 19 özelleştirilebilir oda tipi, sürükleyerek boyutlandırma, mevcut odayı otomatik doldurma, teknoloji seviyesine duyarlı mobilyalar ve VFE desteği. / Smart room architect with 19 customizable room types, drag-to-resize, existing room auto-fill, tech-adaptive tiers, and VFE support.</description>
+</ModMetaData>
